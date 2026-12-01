@@ -1165,3 +1165,5 @@ button.sticker:hover,button.sticker:focus-visible{transform:translateY(-3px) rot
 
 .stage-character.regular .jorge-portrait{width:100%;height:100%;object-fit:contain;object-position:center bottom}.id-photo-pixel.jorge-portrait{display:block;width:100%;height:100%;object-fit:cover;object-position:center 15%}.jorge-ending-portrait{display:block;margin:0 auto 8px;max-height:260px;width:auto}.jorge-line{font-weight:700;margin:6px auto 12px;max-width:34em}
 .dlg-bubble.jorge-line{background:#f4efd8;color:#1a1a1a;border:3px solid #1a1a1a;padding:10px 14px;display:block}
+/* Burbujas de diálogo pegadas al paciente (escritorio) */
+@media (min-width:851px){.stage:not(.home) .speech{left:calc(47% + 92px)!important;right:auto!important;top:46px!important;max-width:min(340px,calc(53% - 120px))!important}}
